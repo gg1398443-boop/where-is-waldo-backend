@@ -1,5 +1,6 @@
 class LevelsController < ApplicationController
   before_action :set_level, only: %i[ show update destroy ]
+  allow_unauthenticated_access only: %i[ index show ]
 
   # GET /levels
   def index
